@@ -1,0 +1,15 @@
+# Theme and Appearance
+theme = Arthur
+font-family = FiraCode Nerd Font Mono
+font-size = 14
+window-theme = auto
+background-opacity = 0.95
+background-blur-radius = 10
+minimum-contrast = 4
+window-colorspace = display-p3
+
+# Behavior Settings
+shell-integration-features = sudo
+confirm-close-surface = false
+working-directory = home
+window-inherit-working-directory = false
